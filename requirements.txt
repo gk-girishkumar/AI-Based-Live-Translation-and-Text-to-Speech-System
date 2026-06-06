@@ -1,0 +1,6 @@
+SpeechRecognition==3.10.4
+PyAudio==0.2.14
+googletrans==4.0.0-rc1
+gTTS==2.5.4
+pygame==2.6.1
+Flask>=3.0.0
